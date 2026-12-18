@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "Yuzhu Wang's research on diffusion models, video generation, and data distillation."
+excerpt: "Yuzhu Wang's research on generative models, video generation, and reinforcement learning."
 author_profile: true
 redirect_from: 
   - /about/
@@ -12,7 +12,7 @@ redirect_from:
 
 I am currently a research intern at **Tsinghua University**, supervised by [Prof. Jun Zhu](https://ml.cs.tsinghua.edu.cn/~jun/index.shtml). I received my bachelor's degree in Artificial Intelligence from **South China University of Technology (SCUT)**.
 
-My research interests mainly include **diffusion models**, **video and image generation**, and **data distillation**.
+My research interests include **generative models**, **video generation**, and **reinforcement learning**.
 
 # Publications
 

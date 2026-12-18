@@ -9,7 +9,8 @@
 
 - title: "SymRegFlow: Symmetry-Regularized Flow Matching for Video World Models"
   authors: "Xi Ye<sup>*</sup>, **Yuzhu Wang**<sup>*</sup>, Xiaoyang Liu, Jiayi Wang, Yangyang Xu, Ruyu Wang, Wenlin Chen, Duo Su, Jun Zhu."
-  venue: "arXiv 2026"
+  venue: "ICLR 2027"
+  peer_reviewed: true
   arxiv: "https://arxiv.org/abs/2610.02726"
   pdf: "https://arxiv.org/pdf/2610.02726"
 
